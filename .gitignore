@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+graphify-out/
+codex.log
+codex.pid
+agy.log
+render.log
+BRIEF.md
+*.mp4
