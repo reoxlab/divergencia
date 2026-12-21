@@ -1,4 +1,4 @@
-# divergencia — Reox Lab v1.0.0
+# divergencia — Reox Lab v1.1.0
 
 Vídeo 9:16 de 45,0 s (1080×1920, 30 fps): la intuición geométrica de la divergencia en campos vectoriales 2D, medida con Python/NumPy propio.
 

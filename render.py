@@ -28,7 +28,7 @@ CIAN = (96, 214, 230)
 ROSA = (244, 130, 168)
 VERDE = (128, 224, 164)
 RAIZ = Path(__file__).resolve().parent
-SALIDA = RAIZ / "divergencia-9x16-v100.mp4"
+SALIDA = RAIZ / "divergencia-9x16-v110.mp4"
 PORTADA = RAIZ / "divergencia-portada.png"
 MOSAICO = RAIZ / "mosaico.png"
 MUSICA = RAIZ / "assets" / "divergencia-ace-step-45s.wav"
@@ -167,16 +167,14 @@ def cabecera(img, t):
 
 
 def pie(img, t, progreso=None):
-    """Pie con barra de progreso por escenas y crédito de música.
+    """Pie con barra de progreso por escenas (sin crédito de música).
 
     Parámetros: imagen, tiempo y fracción 0–1 opcional. Sin retorno.
     """
     d = ImageDraw.Draw(img, "RGBA")
     frac = t / DURACION if progreso is None else progreso
-    d.rounded_rectangle([80, 1812, 1000, 1824], 6, fill=(255, 255, 255, 36))
-    d.rounded_rectangle([80, 1812, 80 + 920 * frac, 1824], 6, fill=DORADO + (255,))
-    texto(d, (540, 1844), "Música generada con ACE-Step 1.5 (MIT)",
-          24, GRIS, "Medium")
+    d.rounded_rectangle([80, 1844, 1000, 1856], 6, fill=(255, 255, 255, 36))
+    d.rounded_rectangle([80, 1844, 80 + 920 * frac, 1856], 6, fill=DORADO + (255,))
 
 
 def a_px(puntos, caja=PANEL_XY, lim=LIM):
@@ -558,9 +556,7 @@ def escena_final(img, t):
     texto(d, (540, 1128), "@reoxlab", 64, BLANCO, "ExtraBold")
     texto(d, (540, 1300), "suscríbete para más simulaciones medidas", 36,
           GRIS, "Medium")
-    texto(d, (540, 1560), "Simulado con Python / NumPy", 30, GRIS, "Medium")
-    texto(d, (540, 1616), "Música generada con ACE-Step 1.5 (MIT)", 30,
-          GRIS, "Medium")
+    texto(d, (540, 1588), "Simulado con Python / NumPy", 30, GRIS, "Medium")
 
 
 def fundido(img, alfa):

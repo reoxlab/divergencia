@@ -1,4 +1,4 @@
-# divergencia — SPEC v1.0.0
+# divergencia — SPEC v1.1.0
 
 Vídeo Reox Lab 9:16, 45,0 s exactos, 1080×1920, 30 fps. Publicación prevista: viernes 25 de junio de 2027, 19:00 CST (tras 13-modelos-ml, jue 24 jun; hueco verificado libre en la tabla maestra el 2026-12-20). Textos en borrador, sin crons ni redes hasta aprobación de textos y visto bueno final de Francisco; FB/YT/X tocarían el 28 may 2027 (28 días antes) tras aprobar.
 
@@ -16,5 +16,5 @@ Intuición geométrica de la divergencia ∇·F en campos vectoriales 2D: positi
 - Guion: gancho 0–3 s; cajita de flujo 3–10 s; fuente 10–17 s; sumidero 17–20 s; código breve 20–24 s; circulación 24–33 s; teorema 33–36 s; veredicto 36–42 s; tarjeta de suscripción solo al final 42–45 s («Ciencia y tecnología sin humo» + @reoxlab).
 - Logo v2 circuito dorado en cabecera desde el fotograma 0; paleta vino #80001E, dorado #CCA757, carbón #131315; Montserrat; español, coma decimal, métrico; una cifra por plano; sin narración genérica.
 - Sin leyenda de crédito ni fuente en vídeo ni textos (fuente solo en notas internas). Crédito en pantalla: «Simulado con Python / NumPy».
-- Música: pista nueva generada con ACE-Step 1.5 (MIT) en Magi, techno épico cinematográfico instrumental 128 BPM, semilla 20270625, 45,000 s, normalizada a ≈−14 LUFS, pico ≤−1 dBTP. Crédito: «Música generada con ACE-Step 1.5 (MIT)».
+- Música: pista nueva generada con ACE-Step 1.5 (MIT) en Magi, techno épico cinematográfico instrumental 128 BPM, semilla 20270625, 45,000 s, normalizada a ≈−14 LUFS, pico ≤−1 dBTP. Sin crédito ACE-Step en pantalla ni textos (regla de Francisco 2026-12-21).
 - Toda función comentada en español (qué hace, parámetros, qué devuelve). Repos: GitHub público reoxlab/divergencia y Gitea privado fpena/divergencia, rama dev por defecto, push solo a dev. Graphify local en Magi.
