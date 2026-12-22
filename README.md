@@ -17,4 +17,4 @@ python3 render.py            # genera mp4, portada y mosaico (requiere assets/di
 ```
 
 ## Créditos
-Simulado con Python / NumPy. Música generada con ACE-Step 1.5 (MIT), pista propia de 45,000 s a 128 BPM, normalizada a ≈−14 LUFS.
+Simulado con Python / NumPy. Música instrumental generada localmente, pista propia de 45,000 s a 128 BPM, normalizada a ≈−14 LUFS.
